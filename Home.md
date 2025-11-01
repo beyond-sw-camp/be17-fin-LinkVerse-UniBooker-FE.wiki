@@ -21,3 +21,7 @@
 # 6. Swagger UI
 [Swagger UI](https://github.com/beyond-sw-camp/be17-fin-LinkVerse-UniBooker-FE/wiki/6.-Swagger-UI)
 <br><br>
+
+# 7. 백엔드 기능테스트
+[백엔드 기능테스트](https://github.com/beyond-sw-camp/be17-fin-LinkVerse-UniBooker-FE/wiki/7.-%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B8%B0%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8)
+<br><br>
